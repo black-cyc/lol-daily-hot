@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T12:19:32.977907+08:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:37:05.063855+08:00",
   "sources": {
     "bilibili": {
       "status": "failed",
       "count": 0,
       "error": "412 Client Error: Precondition Failed for url: https://api.bilibili.com/x/web-interface/search/type?search_type=video&keyword=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F&order=click&page=1",
-      "collected_at": "2026-12-28T12:19:33.477016+08:00"
+      "collected_at": "2026-12-29T13:37:05.596054+08:00"
     },
     "weibo": {
       "status": "ok",
       "count": 0,
       "error": null,
-      "collected_at": "2026-12-28T12:19:34.633647+08:00"
+      "collected_at": "2026-12-29T13:37:06.586456+08:00"
     },
     "hupu": {
       "status": "ok",
       "count": 30,
       "error": null,
-      "collected_at": "2026-12-28T12:19:36.572843+08:00"
+      "collected_at": "2026-12-29T13:37:08.127668+08:00"
     },
     "douyin": {
       "status": "failed",
       "count": 0,
       "error": "未配置 DOUYIN_HOT_API_URL",
-      "collected_at": "2026-12-28T12:19:36.573455+08:00"
+      "collected_at": "2026-12-29T13:37:08.128290+08:00"
     }
   },
   "topics": [
     {
       "id": "topic-1",
-      "title": "AI工坊 849",
+      "title": "AI工坊 935",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "ai",
         "工坊",
-        "849",
+        "935",
         "工坊"
       ],
       "items": [
         {
           "id": "hupu-a822dd295c81bcad",
           "source": "hupu",
-          "title": "AI工坊 849",
+          "title": "AI工坊 935",
           "url": "https://bbs.hupu.com/871",
           "description": "",
           "author": "",
@@ -57,12 +57,12 @@
     },
     {
       "id": "topic-2",
-      "title": "MLB棒球场 33",
+      "title": "MLB棒球场 15",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "mlb",
         "棒球场",
-        "33",
+        "15",
         "棒球",
         "球场"
       ],
@@ -70,7 +70,7 @@
         {
           "id": "hupu-e48f3afe7c4f938a",
           "source": "hupu",
-          "title": "MLB棒球场 33",
+          "title": "MLB棒球场 15",
           "url": "https://bbs.hupu.com/705",
           "description": "",
           "author": "",
@@ -85,19 +85,19 @@
     },
     {
       "id": "topic-3",
-      "title": "NFL专区 2875",
+      "title": "NFL专区 1747",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "nfl",
         "专区",
-        "2875",
+        "1747",
         "专区"
       ],
       "items": [
         {
           "id": "hupu-fc77520dac7c1d37",
           "source": "hupu",
-          "title": "NFL专区 2875",
+          "title": "NFL专区 1747",
           "url": "https://bbs.hupu.com/nfl",
           "description": "",
           "author": "",
@@ -112,7 +112,7 @@
     },
     {
       "id": "topic-4",
-      "title": "WWE专区 3",
+      "title": "WWE专区 2",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "wwe",
@@ -123,7 +123,7 @@
         {
           "id": "hupu-99beff6e9162e813",
           "source": "hupu",
-          "title": "WWE专区 3",
+          "title": "WWE专区 2",
           "url": "https://bbs.hupu.com/833",
           "description": "",
           "author": "",
@@ -138,11 +138,11 @@
     },
     {
       "id": "topic-5",
-      "title": "乒乓球区 2.7w",
+      "title": "乒乓球区 5.6w",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "乒乓球区",
-        "27w",
+        "56w",
         "乒乓",
         "乓球",
         "球区"
@@ -151,7 +151,7 @@
         {
           "id": "hupu-60677b2769016c15",
           "source": "hupu",
-          "title": "乒乓球区 2.7w",
+          "title": "乒乓球区 5.6w",
           "url": "https://bbs.hupu.com/pingpang",
           "description": "",
           "author": "",
@@ -166,11 +166,11 @@
     },
     {
       "id": "topic-6",
-      "title": "健身区 921",
+      "title": "健身区 971",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "健身区",
-        "921",
+        "971",
         "健身",
         "身区"
       ],
@@ -178,7 +178,7 @@
         {
           "id": "hupu-d4230db0954b53b0",
           "source": "hupu",
-          "title": "健身区 921",
+          "title": "健身区 971",
           "url": "https://bbs.hupu.com/fit",
           "description": "",
           "author": "",
@@ -193,11 +193,11 @@
     },
     {
       "id": "topic-7",
-      "title": "动物萌宠区 157",
+      "title": "动物萌宠区 125",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "动物萌宠区",
-        "157",
+        "125",
         "动物",
         "物萌",
         "萌宠",
@@ -207,7 +207,7 @@
         {
           "id": "hupu-a0bb1e0cbfc2579e",
           "source": "hupu",
-          "title": "动物萌宠区 157",
+          "title": "动物萌宠区 125",
           "url": "https://bbs.hupu.com/34",
           "description": "",
           "author": "",
@@ -222,11 +222,11 @@
     },
     {
       "id": "topic-8",
-      "title": "历史区 19.7w",
+      "title": "历史区 23.2w",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "历史区",
-        "197w",
+        "232w",
         "历史",
         "史区"
       ],
@@ -234,7 +234,7 @@
         {
           "id": "hupu-c2a2315c9e885c92",
           "source": "hupu",
-          "title": "历史区 19.7w",
+          "title": "历史区 23.2w",
           "url": "https://bbs.hupu.com/history",
           "description": "",
           "author": "",
@@ -249,11 +249,11 @@
     },
     {
       "id": "topic-9",
-      "title": "台球区 1.2w",
+      "title": "台球区 7777",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "台球区",
-        "12w",
+        "7777",
         "台球",
         "球区"
       ],
@@ -261,7 +261,7 @@
         {
           "id": "hupu-c37ce53807b6c718",
           "source": "hupu",
-          "title": "台球区 1.2w",
+          "title": "台球区 7777",
           "url": "https://bbs.hupu.com/billiards",
           "description": "",
           "author": "",
@@ -276,11 +276,11 @@
     },
     {
       "id": "topic-10",
-      "title": "围棋区 83",
+      "title": "围棋区 21",
       "summary": "该话题汇集了 1 条来自 hupu 的相关内容。内容按标题关键词和热度信号归并，适合继续追踪创作角度。",
       "keywords": [
         "围棋区",
-        "83",
+        "21",
         "围棋",
         "棋区"
       ],
@@ -288,7 +288,7 @@
         {
           "id": "hupu-d084d3604473c581",
           "source": "hupu",
-          "title": "围棋区 83",
+          "title": "围棋区 21",
           "url": "https://bbs.hupu.com/832",
           "description": "",
           "author": "",
